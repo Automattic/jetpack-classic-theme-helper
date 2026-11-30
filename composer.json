@@ -6,7 +6,7 @@
 	"require": {
 		"php": ">=7.4",
 		"automattic/jetpack-assets": "^5.0.22-alpha",
-		"automattic/jetpack-blocks": "^4.0.1",
+		"automattic/jetpack-blocks": "^4.0.2-alpha",
 		"automattic/jetpack-post-media": "^0.3.4"
 	},
 	"require-dev": {
