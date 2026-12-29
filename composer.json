@@ -10,7 +10,7 @@
 		"automattic/jetpack-post-media": "^0.3.10"
 	},
 	"require-dev": {
-		"automattic/jetpack-seo": "^0.18.2",
+		"automattic/jetpack-seo": "^0.18.3-alpha",
 		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
