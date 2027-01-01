@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Replace external glob package with native Node globbing.
 - Update package dependencies.
 
+### Fixed
+- Prevent PHP errors by limiting direct access to files.
+
 ## [0.15.20] - 2026-12-28
 ### Changed
 - Internal updates.
